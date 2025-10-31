@@ -1,0 +1,8 @@
+Now just run:
+
+javac *.java
+java LoginFrame
+
+
+✅ Employee emp1 / 1234 → can submit expenses (saved in expenses.csv)
+✅ Admin admin1 / 1234 → sees all records and approves/rejects them (updates the file)
